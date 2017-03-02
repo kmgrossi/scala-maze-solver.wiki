@@ -4,7 +4,9 @@ Welcome to the scala-maze-solver wiki!
 
 [More Reading on Buffered Image usage in Scala. ](http://otfried.org/scala/drawing.html)
 
-[Syntax cheat sheet:](http://www.newthinktank.com/2015/08/learn-scala-one-video/)
+[Syntax cheat sheet](http://www.newthinktank.com/2015/08/learn-scala-one-video/)
+
+[Scala Code Examples FOR EVERYTHING](https://www.cs.helsinki.fi/u/wikla/OTS/Sisalto/examples/index.html)
 
 ## Object equality method explained:
 
